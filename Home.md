@@ -8,13 +8,13 @@
   <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 
 
-  <dd>[Link zur MapGen Doku](https://sopra.cs.uni-saarland.de/gruppe-5/gruppe-05/wikis/MapGenerator_Rafael)</dd>
+  <dd>[Link zur MapGen Doku](https://github.com/schaefer-dev/sopra_pirate_game/wiki/Map-generator-Doku)</dd>
 </dl>
 
-  <dd>[Link zu GUI Ideen](https://sopra.cs.uni-saarland.de/gruppe-5/gruppe-05/wikis/GUI_Design)</dd>
+  <dd>[Link zu GUI Ideen](https://github.com/schaefer-dev/sopra_pirate_game/wiki/GUI-Design)</dd>
 </dl>
 
-  <dd>[Link zur Klassendokumentation](https://sopra.cs.uni-saarland.de/gruppe-5/gruppe-05/wikis/ClassDocumentation)</dd>
+  <dd>[Link zur Klassendokumentation](https://github.com/schaefer-dev/sopra_pirate_game/wiki/Class-Documentation)</dd>
 
 </html>
 
